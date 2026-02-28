@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Anuj Patel — AI/LLM Engineer | Portfolio</title>
+  <meta name="description" content="Portfolio of Anuj Patel — AI/LLM Engineer specializing in production LLMs, RAG pipelines, NLP, and scalable ML solutions. Python · LangChain · AWS · Vector DBs · MLOps.">
+  <meta name="keywords" content="AI Engineer, LLM Engineer, Machine Learning, NLP, RAG, LangChain, Python, AWS, Portfolio, Anuj Patel">
+  <meta name="author" content="Anuj Patel">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Anuj Patel — AI/LLM Engineer">
+  <meta property="og:description" content="Building production-ready AI systems powered by LLMs, RAG pipelines, and scalable ML solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anujpatel.dev">
+
+  <!-- Preload Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- NAVIGATION — Sticky top bar with smooth scroll links   -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="navbar__inner" role="navigation" aria-label="Main navigation">
+      <a href="#hero" class="navbar__logo" aria-label="Anuj Patel — Home">AP</a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#about" class="navbar__link">About Me</a></li>
+        <li><a href="#experience" class="navbar__link">Experience</a></li>
+        <li><a href="#projects" class="navbar__link">Projects</a></li>
+        <li><a href="#skills" class="navbar__link">Skills</a></li>
+        <li><a href="#education" class="navbar__link">Education</a></li>
+      </ul>
+
+      <a href="#contact" class="navbar__cta">Get in Touch <span class="arrow">↗</span></a>
+
+      <!-- Mobile hamburger button -->
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- HERO — Full-width landing with name, role, CTA         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Hero introduction">
+    <div class="hero__container">
+      <div class="hero__content">
+        <!-- Stats badges -->
+        <div class="hero__stats reveal">
+          <div class="hero__stat">
+            <span class="hero__stat-number">2+</span>
+            <span class="hero__stat-label">Years Experience</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">100K+</span>
+            <span class="hero__stat-label">Messages Processed</span>
+          </div>
+        </div>
+
+        <!-- Main headline -->
+        <h1 class="hero__title reveal">
+          <span class="hero__greeting">— Hi, I'm Anuj Patel</span>
+          <span class="hero__headline">AI/LLM<br>Engineer</span>
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          I build production‑ready AI systems powered by LLMs, RAG pipelines, NLP models, and scalable ML solutions.
+        </p>
+
+        <!-- CTA buttons -->
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">View Projects <span class="arrow">↗</span></a>
+          <a href="#contact" class="btn btn--secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal">
+        <div class="hero__image-wrapper">
+          <img src="assets/images/headshot.png" alt="Anuj Patel — AI/LLM Engineer" class="hero__image" width="480" height="480">
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Scroll down</span>
+      <div class="hero__scroll-arrow">↓</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- ABOUT — Two-column biography and highlights            -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="about" id="about" aria-label="About me">
+    <div class="container">
+      <div class="about__grid">
+        <!-- Left column — text -->
+        <div class="about__text reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Turning complex data<br>into intelligent systems</h2>
+          <p class="about__description">
+            With over two years of hands-on experience at the intersection of machine learning and real-world products, I specialize in building AI systems that don't just work in notebooks — they thrive in production. From predictive models that drive pricing and risk decisions to LLM-powered assistants handling thousands of customer conversations, I focus on delivering measurable impact.
+          </p>
+          <p class="about__description">
+            I've worked across the full model lifecycle — from feature engineering and NLP experimentation to scalable cloud deployment on AWS. Whether it's fine-tuning language models, designing RAG architectures, or building analytics pipelines, I bring a pragmatic, results-driven approach to every challenge.
+          </p>
+        </div>
+
+        <!-- Right column — highlights -->
+        <div class="about__highlights reveal">
+          <div class="about__highlight-card">
+            <div class="about__highlight-icon">⚡</div>
+            <div>
+              <strong>40%</strong>
+              <p>improvement in auto‑response accuracy through AI chat automation</p>
+            </div>
+          </div>
+
+          <div class="about__highlight-card">
+            <div class="about__highlight-icon">🧠</div>
+            <div>
+              <strong>Production‑Grade LLM Integration</strong>
+              <p>Custom NLP models, RAG pipelines, and LLM orchestration for enterprise scale</p>
+            </div>
+          </div>
+
+          <div class="about__highlight-card">
+            <div class="about__highlight-icon">☁️</div>
+            <div>
+              <strong>Scalable Cloud Deployment</strong>
+              <p>AWS S3, EC2, Lambda — end-to-end MLOps and LLMOps pipelines</p>
+            </div>
+          </div>
+
+          <div class="about__highlight-card">
+            <div class="about__highlight-icon">📊</div>
+            <div>
+              <strong>High‑Performance Data Pipelines</strong>
+              <p>Processing 100K+ records with optimized feature engineering workflows</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- EXPERIENCE — Vertical timeline with role cards          -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="experience" id="experience" aria-label="Work experience">
+    <div class="container">
+      <div class="experience__header reveal">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-title">My Professional Journey</h2>
+        <p class="section-subtitle">Over the past few years, I've had the opportunity to work on impactful AI and ML projects — from automating customer interactions to building predictive models in healthcare.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Role 1 — Way2Send -->
+        <article class="timeline__item reveal" role="article">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__role">AI Engineer</h3>
+                <p class="timeline__company">Way2Send Private Limited</p>
+              </div>
+              <div class="timeline__meta">
+                <span class="timeline__date">May 2025 – Present</span>
+                <span class="timeline__location">Kadi, India</span>
+              </div>
+            </div>
+            <ul class="timeline__achievements">
+              <li>Built AI-powered chat automation prototypes (intent detection, message classification), improving auto-response accuracy by <strong>40%</strong> in internal testing.</li>
+              <li>Created lightweight NLP models to process <strong>100,000+</strong> customer messages, enabling smarter routing and cutting manual support workload by <strong>25%</strong>.</li>
+              <li>Integrated LLM-based assistants to automate customer FAQs across WhatsApp/SMS, reducing average response time from minutes to seconds.</li>
+              <li>Developed analytics tools for messaging patterns, resulting in <strong>15%</strong> better engagement insights and improved segmentation.</li>
+              <li>Contributed to AI-driven sentiment analysis and personalization, boosting campaign CTR by <strong>10%</strong> for pilot clients.</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">NLP</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">Python</span>
+              <span class="tag">WhatsApp API</span>
+              <span class="tag">Sentiment Analysis</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Role 2 — Udemity -->
+        <article class="timeline__item reveal" role="article">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__role">Software Engineer Intern</h3>
+                <p class="timeline__company">Udemity</p>
+              </div>
+              <div class="timeline__meta">
+                <span class="timeline__date">Sept 2024 – Dec 2024</span>
+                <span class="timeline__location">Mississauga, ON, Canada</span>
+              </div>
+            </div>
+            <ul class="timeline__achievements">
+              <li>Developed an AI-powered grading system using OpenAI models to evaluate student assignments with high accuracy and efficiency.</li>
+              <li>Integrated the system with Django and AWS S3 for seamless cloud storage and reliable data management.</li>
+              <li>Optimized model performance to enhance grading accuracy and reliability across diverse assignment types.</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">OpenAI</span>
+              <span class="tag">Django</span>
+              <span class="tag">AWS S3</span>
+              <span class="tag">Python</span>
+              <span class="tag">ML</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Role 3 — BrainyBeam -->
+        <article class="timeline__item reveal" role="article">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__role">Python Developer</h3>
+                <p class="timeline__company">BrainyBeam Technologies Pvt. Ltd.</p>
+              </div>
+              <div class="timeline__meta">
+                <span class="timeline__date">Aug 2021 – Oct 2022</span>
+                <span class="timeline__location">Ahmedabad, India</span>
+              </div>
+            </div>
+            <ul class="timeline__achievements">
+              <li>Developed a medicine prediction model using linear regression on healthcare datasets, achieving <strong>95% accuracy</strong> — improving prescription recommendations and reducing manual diagnostic review time by 40%.</li>
+              <li>Processed and analyzed <strong>10,000+</strong> medical records, optimizing feature engineering pipelines and enhancing model reliability for accurate treatment decisions.</li>
+              <li>Applied Git version control, backend optimization, and modular coding practices, resulting in higher system reliability and reduced maintenance costs.</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">Python</span>
+              <span class="tag">ML</span>
+              <span class="tag">Healthcare</span>
+              <span class="tag">Regression</span>
+              <span class="tag">Data Pipelines</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- PROJECTS — Three-column card grid                       -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="projects" id="projects" aria-label="Featured projects">
+    <div class="container">
+      <div class="projects__header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects__grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal" role="article">
+          <div class="project-card__image">
+            <img src="assets/images/project-chat.png" alt="AI Chat Automation System" loading="lazy" width="400" height="260">
+            <div class="project-card__overlay">
+              <span class="project-card__arrow">↗</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">AI Chat Automation System</h3>
+            <p class="project-card__description">End-to-end NLP pipeline for intent detection and smart message routing across WhatsApp and SMS channels. Processes 100K+ messages with 40% accuracy improvement.</p>
+            <div class="project-card__tags">
+              <span class="tag">NLP</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">Python</span>
+              <span class="tag">WhatsApp API</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" role="article">
+          <div class="project-card__image">
+            <img src="assets/images/project-grading.png" alt="LLM Grading Assistant" loading="lazy" width="400" height="260">
+            <div class="project-card__overlay">
+              <span class="project-card__arrow">↗</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">LLM Grading Assistant</h3>
+            <p class="project-card__description">AI-powered automated assignment evaluation system built on OpenAI models. Integrated with Django and AWS S3 for scalable cloud deployment and reliable grading.</p>
+            <div class="project-card__tags">
+              <span class="tag">OpenAI</span>
+              <span class="tag">Django</span>
+              <span class="tag">AWS S3</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" role="article">
+          <div class="project-card__image">
+            <img src="assets/images/project-medicine.png" alt="Medicine Prediction Model" loading="lazy" width="400" height="260">
+            <div class="project-card__overlay">
+              <span class="project-card__arrow">↗</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Medicine Prediction Model</h3>
+            <p class="project-card__description">Regression-based clinical decision-support tool achieving 95% prediction accuracy on healthcare datasets. Reduced manual diagnostic review time by 40%.</p>
+            <div class="project-card__tags">
+              <span class="tag">ML</span>
+              <span class="tag">Healthcare</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal" role="article">
+          <div class="project-card__image">
+            <img src="assets/images/project-rag.png" alt="RAG Pipeline Demo" loading="lazy" width="400" height="260">
+            <div class="project-card__overlay">
+              <span class="project-card__arrow">↗</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">RAG Pipeline Demo</h3>
+            <p class="project-card__description">Retrieval-Augmented Generation pipeline using LangChain and ChromaDB for context-aware Q&A. Deployed on AWS with production-grade vector search capabilities.</p>
+            <div class="project-card__tags">
+              <span class="tag">LangChain</span>
+              <span class="tag">ChromaDB</span>
+              <span class="tag">RAG</span>
+              <span class="tag">AWS</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- SKILLS — Badge grid with icons                          -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="skills" id="skills" aria-label="Skills and technologies">
+    <div class="container">
+      <div class="skills__header reveal">
+        <span class="section-tag">Tech Stack</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+      </div>
+
+      <div class="skills__grid reveal">
+        <!-- AI & ML -->
+        <div class="skill-group">
+          <h3 class="skill-group__title">AI & Machine Learning</h3>
+          <div class="skill-group__badges">
+            <span class="skill-badge">LLMs</span>
+            <span class="skill-badge">GPT / OpenAI API</span>
+            <span class="skill-badge">Google Gemini API</span>
+            <span class="skill-badge">RAG</span>
+            <span class="skill-badge">LangChain</span>
+            <span class="skill-badge">Machine Learning</span>
+            <span class="skill-badge">Deep Learning</span>
+            <span class="skill-badge">NLP</span>
+            <span class="skill-badge">Predictive Modelling</span>
+            <span class="skill-badge">Feature Engineering</span>
+          </div>
+        </div>
+
+        <!-- Languages & Frameworks -->
+        <div class="skill-group">
+          <h3 class="skill-group__title">Languages & Frameworks</h3>
+          <div class="skill-group__badges">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">Django</span>
+            <span class="skill-badge">SQL</span>
+            <span class="skill-badge">Git</span>
+            <span class="skill-badge">REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Infrastructure -->
+        <div class="skill-group">
+          <h3 class="skill-group__title">Cloud & Infrastructure</h3>
+          <div class="skill-group__badges">
+            <span class="skill-badge">AWS S3</span>
+            <span class="skill-badge">AWS EC2</span>
+            <span class="skill-badge">AWS Lambda</span>
+            <span class="skill-badge">ChromaDB</span>
+            <span class="skill-badge">Vector Databases</span>
+            <span class="skill-badge">MLOps</span>
+            <span class="skill-badge">LLMOps</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- EDUCATION — Simple card layout                          -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="education" id="education" aria-label="Education and certifications">
+    <div class="container">
+      <div class="education__header reveal">
+        <span class="section-tag">Education</span>
+        <h2 class="section-title">Education & Certifications</h2>
+      </div>
+
+      <div class="education__grid">
+        <!-- Durham College — Data Analytics -->
+        <article class="education-card reveal" role="article">
+          <div class="education-card__icon">🎓</div>
+          <div class="education-card__content">
+            <h3 class="education-card__degree">Postgraduate — Data Analytics for Business Decision Making</h3>
+            <p class="education-card__school">Durham College</p>
+            <p class="education-card__date">January 2024 – August 2024</p>
+          </div>
+        </article>
+
+        <!-- Durham College — AI -->
+        <article class="education-card reveal" role="article">
+          <div class="education-card__icon">🤖</div>
+          <div class="education-card__content">
+            <h3 class="education-card__degree">Postgraduate — Artificial Intelligence Analysis, Design & Implementation</h3>
+            <p class="education-card__school">Durham College</p>
+            <p class="education-card__date">January 2023 – August 2023</p>
+          </div>
+        </article>
+
+        <!-- GTU -->
+        <article class="education-card reveal" role="article">
+          <div class="education-card__icon">🏛️</div>
+          <div class="education-card__content">
+            <h3 class="education-card__degree">Bachelor of Engineering (B.E.)</h3>
+            <p class="education-card__school">Gujarat Technological University (GTU)</p>
+            <p class="education-card__date">August 2017 – July 2021</p>
+          </div>
+        </article>
+
+        <!-- Honor Roll -->
+        <article class="education-card education-card--award reveal" role="article">
+          <div class="education-card__icon">🏆</div>
+          <div class="education-card__content">
+            <h3 class="education-card__degree">Durham College Honor Roll</h3>
+            <p class="education-card__school">Academic Excellence Award</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- CONTACT — Center-aligned with form and email            -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="contact" id="contact" aria-label="Contact me">
+    <div class="container">
+      <div class="contact__content reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Got a project or role in mind?<br>Let's talk.</h2>
+        <p class="contact__subtitle">I'm always open to discussing new opportunities, AI projects, or partnerships. Drop me a message and I'll get back to you promptly.</p>
+
+        <form class="contact__form" id="contactForm" action="mailto:2000anujpatel@gmail.com" method="POST" enctype="text/plain" aria-label="Contact form">
+          <div class="contact__form-row">
+            <div class="contact__form-group">
+              <label for="contactName" class="sr-only">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Your Name" required autocomplete="name">
+            </div>
+            <div class="contact__form-group">
+              <label for="contactEmail" class="sr-only">Your Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="Your Email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="contact__form-group">
+            <label for="contactSubject" class="sr-only">Subject</label>
+            <input type="text" id="contactSubject" name="subject" placeholder="Subject" required>
+          </div>
+          <div class="contact__form-group">
+            <label for="contactMessage" class="sr-only">Message</label>
+            <textarea id="contactMessage" name="message" placeholder="Your message..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message <span class="arrow">↗</span></button>
+        </form>
+
+        <div class="contact__alt">
+          <p>Or reach me directly at <a href="mailto:2000anujpatel@gmail.com" class="contact__email">2000anujpatel@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- FOOTER — Dark theme with social links                   -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="#about">About Me</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+      </nav>
+
+      <div class="footer__contact">
+        <a href="mailto:2000anujpatel@gmail.com" class="footer__email" aria-label="Email Anuj Patel">2000anujpatel@gmail.com</a>
+      </div>
+
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/anuj020" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="footer__social-link">
+          <!-- LinkedIn SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="https://anuj-patel-datascientist-hd0pgz5.gamma.site/" target="_blank" rel="noopener noreferrer" aria-label="Portfolio website" class="footer__social-link">
+          <!-- Globe SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer__copyright">&copy; 2025 Anuj Patel. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
